@@ -1,0 +1,142 @@
+{
+  "pherc0814-46527": {
+    "supervision_mask": {
+      "shape": [
+        2130,
+        3455
+      ],
+      "sha": "5595a67c5fb7772c742f4e9fa6577044681a0c34220630ef557fc99445a2ed76",
+      "identifiers": [
+        "PHerc0814",
+        "20260226000000-46527_2um_try2",
+        "20260309142202"
+      ]
+    },
+    "validation_mask": {
+      "shape": [
+        2130,
+        3455
+      ],
+      "sha": "ae82419567832cac8342a031476b4edcb89a9a039847622e9fc33fea7cc593ec",
+      "identifiers": [
+        "PHerc0814",
+        "20260226000000-46527_2um_try2",
+        "20260309142202"
+      ]
+    },
+    "inklabels": {
+      "shape": [
+        2130,
+        3455
+      ],
+      "sha": "8accc41dcfa60b35081bf1e1a3ad10ec90b6d94b37becd322c4bd61153b1b669",
+      "identifiers": [
+        "PHerc0814",
+        "20260226000000-46527_2um_try2",
+        "20260309142202"
+      ]
+    }
+  },
+  "pherc0139-w016": {
+    "supervision_mask": {
+      "shape": [
+        7020,
+        7220
+      ],
+      "sha": "a7054a6f6f5694efec3c0edc94efe1d0bfb5e10c3e0c1efcec4464cfc2a08b85",
+      "identifiers": [
+        "PHerc0139",
+        "20250108000004-w029_2025010827",
+        "20260102150214"
+      ]
+    },
+    "validation_mask": {
+      "shape": [
+        7020,
+        7220
+      ],
+      "sha": "ecaf05d7f67fc617e44a37e0dff8d8cf3c829804601bbfbcf24fb3678c6dbe9c",
+      "identifiers": [
+        "PHerc0139",
+        "20250108000004-w029_2025010827",
+        "20260102150214"
+      ]
+    },
+    "inklabels": {
+      "shape": [
+        7020,
+        7220
+      ],
+      "sha": "cdc26f0b659018b8d7216a8778e2dca9606529d5148b3a2b09de69ffd5d3d26a",
+      "identifiers": [
+        "PHerc0139",
+        "20250108000004-w029_2025010827",
+        "20260102150214"
+      ]
+    }
+  },
+  "pherc1667-w029": {
+    "supervision_mask": {
+      "shape": [
+        9500,
+        7830
+      ],
+      "sha": "c88424e266bd7e49e752ab7926c329f264b438a7f3de591176a98b043c9d59ca",
+      "identifiers": [
+        "PHerc1667",
+        "20251212185248-w029_20251212185248662_flatboi",
+        "20251217075048"
+      ]
+    },
+    "validation_mask": {
+      "shape": [
+        9500,
+        7830
+      ],
+      "sha": "7f17d796dd8a22b4c70547f099ced0f0077cfcfac21b52eb94b6f586686d6718",
+      "identifiers": [
+        "PHerc1667",
+        "20251212185248-w029_20251212185248662_flatboi",
+        "20251217075048"
+      ]
+    },
+    "inklabels": {
+      "shape": [
+        9500,
+        7830
+      ],
+      "sha": "7b8c21a0cde3f78c3b269b60f6cc097044a59f28a50f5e1b1a084b1f1f1a3070",
+      "identifiers": [
+        "PHerc1667",
+        "20251212185248-w029_20251212185248662_flatboi",
+        "20251217075048"
+      ]
+    }
+  },
+  "pherc1667-w028": {
+    "supervision_mask": {
+      "shape": [
+        9355,
+        7585
+      ],
+      "sha": "db62254fa671617c6fde407b541b53e326bb670acb06589b1c48ec8bd9efb585",
+      "identifiers": [
+        "PHerc1667",
+        "20251208130119-w028_20251208130119156_flatboi",
+        "20251217075048"
+      ]
+    },
+    "inklabels": {
+      "shape": [
+        9355,
+        7585
+      ],
+      "sha": "9eb3a287134753887adc76a5f9baa82bd461fe0e5cb4688c76505f418814142b",
+      "identifiers": [
+        "PHerc1667",
+        "20251208130119-w028_20251208130119156_flatboi",
+        "20251217075048"
+      ]
+    }
+  }
+}

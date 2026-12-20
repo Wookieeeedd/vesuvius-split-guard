@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+/main.training.csv text eol=lf
+/main.validation.csv text eol=lf

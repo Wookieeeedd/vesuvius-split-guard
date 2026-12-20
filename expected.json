@@ -1,0 +1,818 @@
+{
+  "pherc1667-w028": {
+    "case": "pherc1667-w028",
+    "reference": "1667",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 382353,
+    "rejected": 245,
+    "recoverable": 8283,
+    "original": {
+      "crops": 963,
+      "labels": 844786,
+      "ink": 230544,
+      "occurrences": 11520793,
+      "new": 0,
+      "boxes": "fce1042b8d936d11178523dfa213e0c067d817c6915f916ee7b55e7ed62b2fc6"
+    },
+    "drop": {
+      "crops": 718,
+      "labels": 691791,
+      "ink": 190406,
+      "occurrences": 9178550,
+      "new": 0,
+      "boxes": "2953356bc01b32a760140cd8715d83a477d1f84d64aa6499cf21b0b33e39bd4a"
+    },
+    "matched": {
+      "crops": 718,
+      "labels": 700074,
+      "ink": 190406,
+      "occurrences": 9172320,
+      "new": 65,
+      "boxes": "056c50fac544cf80f3d9d606549a3ca487502238153993fc229383dfda4c7e74"
+    },
+    "gain": 8283,
+    "gain_ink": 0,
+    "add": {
+      "crops": 783,
+      "labels": 700074,
+      "ink": 190406,
+      "occurrences": 9263872,
+      "new": 65,
+      "boxes": "cf01ed3966260bb1d4aff3aa74638bda59706796969705d46d5b70cdb70903c9"
+    },
+    "ct": {
+      "total": 8283,
+      "center": 8283,
+      "center_ink": 0,
+      "full": 8283,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "814": {
+    "case": "814",
+    "reference": "814",
+    "validation": 254,
+    "val_boxes": "0b1c55bb3f3d12a014c68fd7a51ba3ffb1f4e4bc1572d347f12b7e81eeb78448",
+    "protected": 161051,
+    "rejected": 100,
+    "recoverable": 10772,
+    "original": {
+      "crops": 479,
+      "labels": 428993,
+      "ink": 127043,
+      "occurrences": 5975951,
+      "new": 0,
+      "boxes": "bb7fa7aa174f58bc942ba9720141aebe2c252a1fd3c2e122995101e541c9085d"
+    },
+    "drop": {
+      "crops": 379,
+      "labels": 406940,
+      "ink": 127043,
+      "occurrences": 5144905,
+      "new": 0,
+      "boxes": "e90ad6a6f195242c201e5604cfb5dc6b9d7557e8c520bfb6ad547eead81477a4"
+    },
+    "matched": {
+      "crops": 379,
+      "labels": 417631,
+      "ink": 127043,
+      "occurrences": 5929416,
+      "new": 100,
+      "boxes": "a2bd2e1a9ddec2b3c1d0de69fe927c3ebba7c020fa593a29b3439ea3f0f11126"
+    },
+    "gain": 10691,
+    "gain_ink": 0,
+    "add": {
+      "crops": 479,
+      "labels": 417631,
+      "ink": 127043,
+      "occurrences": 6580452,
+      "new": 100,
+      "boxes": "2cdb3aba4e88516f9924b27a4bd070c95d50744de2458a5d42ec47def96ebd80"
+    },
+    "ct": {
+      "total": 10691,
+      "center": 10691,
+      "center_ink": 0,
+      "full": 10691,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "139": {
+    "case": "139",
+    "reference": "139",
+    "validation": 282,
+    "val_boxes": "d73eb98fa69800e3b817fd3d72ed6349e621755402deb00c82a6598cb6e8fd72",
+    "protected": 178146,
+    "rejected": 159,
+    "recoverable": 19604,
+    "original": {
+      "crops": 616,
+      "labels": 500381,
+      "ink": 116584,
+      "occurrences": 7069510,
+      "new": 0,
+      "boxes": "ad0ab1d506a32f3659eb1d00d17f9c0521779137f97524047c2a6a13f8f9aa91"
+    },
+    "drop": {
+      "crops": 457,
+      "labels": 462707,
+      "ink": 108369,
+      "occurrences": 5833298,
+      "new": 0,
+      "boxes": "ddb6ac4dadf65cbe6c9821161d25500d02b9e6723e721cce97a833884ce6964d"
+    },
+    "matched": {
+      "crops": 457,
+      "labels": 482212,
+      "ink": 113910,
+      "occurrences": 7022480,
+      "new": 159,
+      "boxes": "a067eeb7692cec11621b08e5207b0fa4614f3ef3156746ab78f600931a854a98"
+    },
+    "gain": 19505,
+    "gain_ink": 5541,
+    "add": {
+      "crops": 616,
+      "labels": 482212,
+      "ink": 113910,
+      "occurrences": 8075068,
+      "new": 159,
+      "boxes": "7a006ad206bbd0ba65cb90cd6826685f571ecb587c428621e4f0147934e1c0bd"
+    },
+    "ct": {
+      "total": 19505,
+      "center": 19505,
+      "center_ink": 5541,
+      "full": 19503,
+      "full_ink": 5539,
+      "empty_109": 0
+    }
+  },
+  "1667": {
+    "case": "1667",
+    "reference": "1667",
+    "validation": 514,
+    "val_boxes": "9c26e31d86cc85d93602e2b87b2579997d3ba668e9e2046516e8b227da616b5d",
+    "protected": 382353,
+    "rejected": 105,
+    "recoverable": 9903,
+    "original": {
+      "crops": 1394,
+      "labels": 1213836,
+      "ink": 356351,
+      "occurrences": 16274922,
+      "new": 0,
+      "boxes": "50d454855af5da51fbe5f245dba118ea9969a438f4cdad330f91016e742f51a7"
+    },
+    "drop": {
+      "crops": 1289,
+      "labels": 1188553,
+      "ink": 348273,
+      "occurrences": 15345542,
+      "new": 0,
+      "boxes": "48a637d4bc85ceb948ef26276491cca3f2bde4a81951cfc3288fb52537927f34"
+    },
+    "matched": {
+      "crops": 1289,
+      "labels": 1198456,
+      "ink": 350499,
+      "occurrences": 15890543,
+      "new": 41,
+      "boxes": "d8be989fe21bdd8604e09442068474a2925acd6b928b07d9c1723b5cc089b9ac"
+    },
+    "gain": 9903,
+    "gain_ink": 2226,
+    "add": {
+      "crops": 1330,
+      "labels": 1198456,
+      "ink": 350499,
+      "occurrences": 15902270,
+      "new": 41,
+      "boxes": "763d79e45dfd2fff4a6d9e97e2fa2e1a0675ecd3ad4509ad2723e5ef27a6041a"
+    },
+    "ct": {
+      "total": 9903,
+      "center": 9903,
+      "center_ink": 2226,
+      "full": 9903,
+      "full_ink": 2226,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w017": {
+    "case": "pherc0139-w017",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 870,
+      "labels": 760923,
+      "ink": 236885,
+      "occurrences": 10392742,
+      "new": 0,
+      "boxes": "c8fe9d567e0abae0adb200e34c854b68c35db5c1163db44c50e913536ecddfb6"
+    },
+    "drop": {
+      "crops": 870,
+      "labels": 760923,
+      "ink": 236885,
+      "occurrences": 10392742,
+      "new": 0,
+      "boxes": "c8fe9d567e0abae0adb200e34c854b68c35db5c1163db44c50e913536ecddfb6"
+    },
+    "matched": {
+      "crops": 870,
+      "labels": 760923,
+      "ink": 236885,
+      "occurrences": 10392742,
+      "new": 0,
+      "boxes": "c8fe9d567e0abae0adb200e34c854b68c35db5c1163db44c50e913536ecddfb6"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 870,
+      "labels": 760923,
+      "ink": 236885,
+      "occurrences": 10392742,
+      "new": 0,
+      "boxes": "c8fe9d567e0abae0adb200e34c854b68c35db5c1163db44c50e913536ecddfb6"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w028": {
+    "case": "pherc0139-w028",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 1882,
+      "labels": 1756635,
+      "ink": 438217,
+      "occurrences": 25820876,
+      "new": 0,
+      "boxes": "4c899377bd163b83cf364874fb66bf12d108a71a8f39d3d4a42f4c9d90f493d0"
+    },
+    "drop": {
+      "crops": 1882,
+      "labels": 1756635,
+      "ink": 438217,
+      "occurrences": 25820876,
+      "new": 0,
+      "boxes": "4c899377bd163b83cf364874fb66bf12d108a71a8f39d3d4a42f4c9d90f493d0"
+    },
+    "matched": {
+      "crops": 1882,
+      "labels": 1756635,
+      "ink": 438217,
+      "occurrences": 25820876,
+      "new": 0,
+      "boxes": "4c899377bd163b83cf364874fb66bf12d108a71a8f39d3d4a42f4c9d90f493d0"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 1882,
+      "labels": 1756635,
+      "ink": 438217,
+      "occurrences": 25820876,
+      "new": 0,
+      "boxes": "4c899377bd163b83cf364874fb66bf12d108a71a8f39d3d4a42f4c9d90f493d0"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w029": {
+    "case": "pherc0139-w029",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 565,
+      "labels": 478776,
+      "ink": 122659,
+      "occurrences": 6231889,
+      "new": 0,
+      "boxes": "fd74022b09d76b731a7f44ccf57634cfbe065ab3fb3601d634d3dc09e3216b69"
+    },
+    "drop": {
+      "crops": 565,
+      "labels": 478776,
+      "ink": 122659,
+      "occurrences": 6231889,
+      "new": 0,
+      "boxes": "fd74022b09d76b731a7f44ccf57634cfbe065ab3fb3601d634d3dc09e3216b69"
+    },
+    "matched": {
+      "crops": 565,
+      "labels": 478776,
+      "ink": 122659,
+      "occurrences": 6231889,
+      "new": 0,
+      "boxes": "fd74022b09d76b731a7f44ccf57634cfbe065ab3fb3601d634d3dc09e3216b69"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 565,
+      "labels": 478776,
+      "ink": 122659,
+      "occurrences": 6231889,
+      "new": 0,
+      "boxes": "fd74022b09d76b731a7f44ccf57634cfbe065ab3fb3601d634d3dc09e3216b69"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w035": {
+    "case": "pherc0139-w035",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 1207,
+      "labels": 1018807,
+      "ink": 321475,
+      "occurrences": 13262327,
+      "new": 0,
+      "boxes": "c469fb010d8e6ae2a654538d6fa91eeabe932bbbc8fb06849db7922f71bb8385"
+    },
+    "drop": {
+      "crops": 1207,
+      "labels": 1018807,
+      "ink": 321475,
+      "occurrences": 13262327,
+      "new": 0,
+      "boxes": "c469fb010d8e6ae2a654538d6fa91eeabe932bbbc8fb06849db7922f71bb8385"
+    },
+    "matched": {
+      "crops": 1207,
+      "labels": 1018807,
+      "ink": 321475,
+      "occurrences": 13262327,
+      "new": 0,
+      "boxes": "c469fb010d8e6ae2a654538d6fa91eeabe932bbbc8fb06849db7922f71bb8385"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 1207,
+      "labels": 1018807,
+      "ink": 321475,
+      "occurrences": 13262327,
+      "new": 0,
+      "boxes": "c469fb010d8e6ae2a654538d6fa91eeabe932bbbc8fb06849db7922f71bb8385"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w039": {
+    "case": "pherc0139-w039",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 629,
+      "labels": 546650,
+      "ink": 175085,
+      "occurrences": 7141622,
+      "new": 0,
+      "boxes": "b52650d16472d743954969f495598467b918787ab52b258ec81d12fa2dce5c15"
+    },
+    "drop": {
+      "crops": 629,
+      "labels": 546650,
+      "ink": 175085,
+      "occurrences": 7141622,
+      "new": 0,
+      "boxes": "b52650d16472d743954969f495598467b918787ab52b258ec81d12fa2dce5c15"
+    },
+    "matched": {
+      "crops": 629,
+      "labels": 546650,
+      "ink": 175085,
+      "occurrences": 7141622,
+      "new": 0,
+      "boxes": "b52650d16472d743954969f495598467b918787ab52b258ec81d12fa2dce5c15"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 629,
+      "labels": 546650,
+      "ink": 175085,
+      "occurrences": 7141622,
+      "new": 0,
+      "boxes": "b52650d16472d743954969f495598467b918787ab52b258ec81d12fa2dce5c15"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w040": {
+    "case": "pherc0139-w040",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 9,
+    "recoverable": 0,
+    "original": {
+      "crops": 1840,
+      "labels": 1548394,
+      "ink": 687679,
+      "occurrences": 19270342,
+      "new": 0,
+      "boxes": "b3ff9fec1fbbf357818e6803a2728d6e0e6b38b2eb902ff36bd98ab7e318d79b"
+    },
+    "drop": {
+      "crops": 1831,
+      "labels": 1548394,
+      "ink": 687679,
+      "occurrences": 19255878,
+      "new": 0,
+      "boxes": "17c4c8548472d9683558810a08d44ef3ef99a1c2fa0f8e851ed4e02073983ad2"
+    },
+    "matched": {
+      "crops": 1831,
+      "labels": 1548394,
+      "ink": 687679,
+      "occurrences": 19255878,
+      "new": 0,
+      "boxes": "17c4c8548472d9683558810a08d44ef3ef99a1c2fa0f8e851ed4e02073983ad2"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 1831,
+      "labels": 1548394,
+      "ink": 687679,
+      "occurrences": 19255878,
+      "new": 0,
+      "boxes": "17c4c8548472d9683558810a08d44ef3ef99a1c2fa0f8e851ed4e02073983ad2"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w041": {
+    "case": "pherc0139-w041",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 608,
+      "labels": 526815,
+      "ink": 219913,
+      "occurrences": 7151337,
+      "new": 0,
+      "boxes": "f3aca73724c2f82f1ebf503c45f580e942a776dc7dfdbcc6e128f7a6fbc1800c"
+    },
+    "drop": {
+      "crops": 608,
+      "labels": 526815,
+      "ink": 219913,
+      "occurrences": 7151337,
+      "new": 0,
+      "boxes": "f3aca73724c2f82f1ebf503c45f580e942a776dc7dfdbcc6e128f7a6fbc1800c"
+    },
+    "matched": {
+      "crops": 608,
+      "labels": 526815,
+      "ink": 219913,
+      "occurrences": 7151337,
+      "new": 0,
+      "boxes": "f3aca73724c2f82f1ebf503c45f580e942a776dc7dfdbcc6e128f7a6fbc1800c"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 608,
+      "labels": 526815,
+      "ink": 219913,
+      "occurrences": 7151337,
+      "new": 0,
+      "boxes": "f3aca73724c2f82f1ebf503c45f580e942a776dc7dfdbcc6e128f7a6fbc1800c"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc0139-w043": {
+    "case": "pherc0139-w043",
+    "reference": "139",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 178146,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 512,
+      "labels": 433168,
+      "ink": 193692,
+      "occurrences": 5276885,
+      "new": 0,
+      "boxes": "8952a0adff00e571ab5d0c5a25ea9c967b0b93dd5cf095c7e36cdcece93c24ee"
+    },
+    "drop": {
+      "crops": 512,
+      "labels": 433168,
+      "ink": 193692,
+      "occurrences": 5276885,
+      "new": 0,
+      "boxes": "8952a0adff00e571ab5d0c5a25ea9c967b0b93dd5cf095c7e36cdcece93c24ee"
+    },
+    "matched": {
+      "crops": 512,
+      "labels": 433168,
+      "ink": 193692,
+      "occurrences": 5276885,
+      "new": 0,
+      "boxes": "8952a0adff00e571ab5d0c5a25ea9c967b0b93dd5cf095c7e36cdcece93c24ee"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 512,
+      "labels": 433168,
+      "ink": 193692,
+      "occurrences": 5276885,
+      "new": 0,
+      "boxes": "8952a0adff00e571ab5d0c5a25ea9c967b0b93dd5cf095c7e36cdcece93c24ee"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc1667-w013": {
+    "case": "pherc1667-w013",
+    "reference": "1667",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 382353,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 3674,
+      "labels": 3358655,
+      "ink": 1012042,
+      "occurrences": 47500222,
+      "new": 0,
+      "boxes": "f907e3813e770b83fb09842772ad21a9cc1054bb4df1efee4e1ee22f842fe362"
+    },
+    "drop": {
+      "crops": 3674,
+      "labels": 3358655,
+      "ink": 1012042,
+      "occurrences": 47500222,
+      "new": 0,
+      "boxes": "f907e3813e770b83fb09842772ad21a9cc1054bb4df1efee4e1ee22f842fe362"
+    },
+    "matched": {
+      "crops": 3674,
+      "labels": 3358655,
+      "ink": 1012042,
+      "occurrences": 47500222,
+      "new": 0,
+      "boxes": "f907e3813e770b83fb09842772ad21a9cc1054bb4df1efee4e1ee22f842fe362"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 3674,
+      "labels": 3358655,
+      "ink": 1012042,
+      "occurrences": 47500222,
+      "new": 0,
+      "boxes": "f907e3813e770b83fb09842772ad21a9cc1054bb4df1efee4e1ee22f842fe362"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc1667-w018": {
+    "case": "pherc1667-w018",
+    "reference": "1667",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 382353,
+    "rejected": 96,
+    "recoverable": 5797,
+    "original": {
+      "crops": 15107,
+      "labels": 13899340,
+      "ink": 3165510,
+      "occurrences": 199126975,
+      "new": 0,
+      "boxes": "0bd7893fea696ac7671236bd9773b75dd90b54ce2608fa653f73f0294a3164c0"
+    },
+    "drop": {
+      "crops": 15011,
+      "labels": 13893543,
+      "ink": 3164604,
+      "occurrences": 198511353,
+      "new": 0,
+      "boxes": "4050c4c0aaee38f8026538860d27ec306a279bfa07ab60e4e7da9223cca68786"
+    },
+    "matched": {
+      "crops": 15011,
+      "labels": 13899340,
+      "ink": 3165510,
+      "occurrences": 198638802,
+      "new": 8,
+      "boxes": "9884209eb4030cd07d54b17253bf2b57c1870a52df4945263a8a184494b34b07"
+    },
+    "gain": 5797,
+    "gain_ink": 906,
+    "add": {
+      "crops": 15019,
+      "labels": 13899340,
+      "ink": 3165510,
+      "occurrences": 198638812,
+      "new": 8,
+      "boxes": "a06a5f6b4dfe83f130f6fc719261bc9824f6d2f49be3bf3cc365f2c59eae77c2"
+    },
+    "ct": {
+      "total": 5797,
+      "center": 5089,
+      "center_ink": 679,
+      "full": 5089,
+      "full_ink": 679,
+      "empty_109": 708
+    }
+  },
+  "pherc1667-w023": {
+    "case": "pherc1667-w023",
+    "reference": "1667",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 382353,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 5910,
+      "labels": 5404437,
+      "ink": 1295831,
+      "occurrences": 76495652,
+      "new": 0,
+      "boxes": "81363c3aced548eb7c0237aae195de387d6f920b5fd89b5541e29cee1e8020e7"
+    },
+    "drop": {
+      "crops": 5910,
+      "labels": 5404437,
+      "ink": 1295831,
+      "occurrences": 76495652,
+      "new": 0,
+      "boxes": "81363c3aced548eb7c0237aae195de387d6f920b5fd89b5541e29cee1e8020e7"
+    },
+    "matched": {
+      "crops": 5910,
+      "labels": 5404437,
+      "ink": 1295831,
+      "occurrences": 76495652,
+      "new": 0,
+      "boxes": "81363c3aced548eb7c0237aae195de387d6f920b5fd89b5541e29cee1e8020e7"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 5910,
+      "labels": 5404437,
+      "ink": 1295831,
+      "occurrences": 76495652,
+      "new": 0,
+      "boxes": "81363c3aced548eb7c0237aae195de387d6f920b5fd89b5541e29cee1e8020e7"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  },
+  "pherc1667-w031": {
+    "case": "pherc1667-w031",
+    "reference": "1667",
+    "validation": 0,
+    "val_boxes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "protected": 382353,
+    "rejected": 0,
+    "recoverable": 0,
+    "original": {
+      "crops": 2866,
+      "labels": 2621780,
+      "ink": 624019,
+      "occurrences": 37095621,
+      "new": 0,
+      "boxes": "bc0ea1dcfea3dc10d3c6ea9a2dd99d9aa8954414b480ac2cc44eeb206aba2340"
+    },
+    "drop": {
+      "crops": 2866,
+      "labels": 2621780,
+      "ink": 624019,
+      "occurrences": 37095621,
+      "new": 0,
+      "boxes": "bc0ea1dcfea3dc10d3c6ea9a2dd99d9aa8954414b480ac2cc44eeb206aba2340"
+    },
+    "matched": {
+      "crops": 2866,
+      "labels": 2621780,
+      "ink": 624019,
+      "occurrences": 37095621,
+      "new": 0,
+      "boxes": "bc0ea1dcfea3dc10d3c6ea9a2dd99d9aa8954414b480ac2cc44eeb206aba2340"
+    },
+    "gain": 0,
+    "gain_ink": 0,
+    "add": {
+      "crops": 2866,
+      "labels": 2621780,
+      "ink": 624019,
+      "occurrences": 37095621,
+      "new": 0,
+      "boxes": "bc0ea1dcfea3dc10d3c6ea9a2dd99d9aa8954414b480ac2cc44eeb206aba2340"
+    },
+    "ct": {
+      "total": 0,
+      "center": 0,
+      "center_ink": 0,
+      "full": 0,
+      "full_ink": 0,
+      "empty_109": 0
+    }
+  }
+}
